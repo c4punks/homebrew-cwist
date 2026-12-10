@@ -1,8 +1,8 @@
 class Cwist < Formula
   desc "C17 web framework and application server"
   homepage "https://github.com/c4punks/CWIST"
-  url "https://github.com/c4punks/CWIST/releases/download/v4.4.6/cwist-4.4.6.tar.gz"
-  sha256 "d542632ab328a27b5f4f4d6dbf2c5c1717c35c5ae168f947ddd395c9a441e033"
+  url "https://github.com/c4punks/CWIST/releases/download/v4.4.7/cwist-4.4.7.tar.gz"
+  sha256 "d892e4ee9fc313a8506a3580c43ecc194e997ddd4df3367d228e66e658db7c55"
   license all_of: ["MIT", "Apache-2.0", "BSD-3-Clause", :public_domain]
 
   livecheck do
@@ -19,8 +19,8 @@ class Cwist < Formula
   uses_from_macos "zlib"
 
   def install
-    system "make", "-j#{ENV.make_jobs}", "CWIST_SQLITE_FTS5=1", "VERSION=4.4.6"
-    system "make", "install", "PREFIX=#{prefix}", "CWIST_SQLITE_FTS5=1", "VERSION=4.4.6"
+    system "make", "-j#{ENV.make_jobs}", "CWIST_SQLITE_FTS5=1", "VERSION=4.4.7"
+    system "make", "install", "PREFIX=#{prefix}", "CWIST_SQLITE_FTS5=1", "VERSION=4.4.7"
   end
 
   test do
