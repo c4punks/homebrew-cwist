@@ -2,7 +2,7 @@ class Cwist < Formula
   desc "C17 web framework and application server"
   homepage "https://github.com/c4punks/CWIST"
   url "https://github.com/c4punks/CWIST/releases/download/v4.4.7/cwist-4.4.7.tar.gz"
-  sha256 "d892e4ee9fc313a8506a3580c43ecc194e997ddd4df3367d228e66e658db7c55"
+  sha256 "a80c814c03eb46ac4a3ab635babbacf1d79b085824c6730cf3e59ee9e1540430"
   license all_of: ["MIT", "Apache-2.0", "BSD-3-Clause", :public_domain]
 
   livecheck do
